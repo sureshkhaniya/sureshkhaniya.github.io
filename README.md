@@ -113,3 +113,10 @@ Software should be:
 - Performance optimization audit
 - Security hardening review
 
+
+## Interactive forecasting projects
+
+- [EnerCast — Energy Forecasting & Optimization](https://sureshkhaniya.github.io/projects/enercast/)
+- [AeroCast — Aviation Forecasting & Optimization](https://sureshkhaniya.github.io/projects/aerocast/)
+
+Both public demonstrations use explicitly labeled synthetic data and reproducible forecasting and optimization outputs.
