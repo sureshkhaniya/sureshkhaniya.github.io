@@ -19,8 +19,17 @@ with sync_playwright() as pw:
             assert page.locator(".orbit-node").count()==6
             page.locator(".orbit-node").first.focus()
             assert "simulated observations" in page.locator("#hud-description").inner_text()
+            assert page.locator("#hud-voice").get_attribute("aria-pressed")=="true"
+            page.locator("#hud-voice").click()
+            assert page.locator("#hud-voice").get_attribute("aria-pressed")=="false"
             page.locator("#hud-voice").click()
             assert page.locator("#hud-voice").get_attribute("aria-pressed")=="true"
+            assert page.locator("#panorama").is_visible()
+            assert page.locator("#panorama").evaluate("e=>e.width>0 && e.height>0")
+            page.locator("#panorama-toggle").click()
+            assert not page.locator("#panorama").is_visible()
+            page.locator("#panorama-toggle").click()
+            assert page.locator("#panorama").is_visible()
             page.locator("#hud-stop").click()
             page.locator("#hud-motion").click()
             assert page.locator("#intelligence").evaluate("e=>e.classList.contains('motion-paused')")
