@@ -1,0 +1,1 @@
+.narration-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px;padding:14px;border:1px solid var(--line);background:var(--panel);border-radius:14px}.narration-controls span{font-size:12px;color:var(--muted)}.narration-controls button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}[hidden]{display:none!important}
